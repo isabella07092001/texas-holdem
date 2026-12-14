@@ -9,3 +9,4 @@ Gehe jetzt die Folien texas_holdem_hand_evaluation.pdf durch. Plane nun im Unter
 
 // b)
 
+Füge jetzt calcWinProb(playerCards, talon, nrOfPlayers) als Schnittstelle für das Fromtend in Version 2 ein, die die Gewinnwahrscheinlichkeit als Wert zwischen 0 und 1 zurückgibt.
